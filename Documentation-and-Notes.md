@@ -6,6 +6,7 @@ The MTA's "Riding Safety" webpage provides limited safety information for bus ri
 - Eyes on the street - open businesses, residences, cameras, etc.
 - Historic crime data
 - Foot traffic
+- What's the average wait time for transportation arrival?
 - Is the waiting area obscured from public view?
 
 #####Jumble O' Notes 4 Yr Cogitation
