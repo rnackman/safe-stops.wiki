@@ -3,6 +3,7 @@
 - [Rockefeller Public Transportation Study 2014](https://www.rockefellerfoundation.org/about-us/news-media/access-public-transportation-top/)
 - [UN Women - Safe Public Transit](http://www.endvawnow.org/en/articles/252-safe-public-transit-for-women-and-girls-.html)
 - [OpenIDEO Submission - RateMyBus](https://challenges.openideo.com/challenge/womens-safety/ideas/ratemybus-a-crowdsourced-mobile-safety-rating-and-review-app-for-bus-routes-and-stops-designed-to-help-women-and-girls-choose-the-safest-transportation-when-traveling-for-work-school-and-in-town-to-combat-gender-based-violence-and-harassment)
+- [UN-Habitat Global Assessment on Women's Safety](http://www.endvawnow.org/uploads/browser/files/Safety%20Survey.pdf)
 
 #### Datasets
 - [Foot Traffic](http://blog.placemeter.com/2014/01/17/one-way-placemeters-working-with-nyc-to-help-local-businesses/#more-79)
