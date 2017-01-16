@@ -8,6 +8,7 @@ The MTA's "Riding Safety" webpage provides limited safety information for bus ri
 - Foot traffic
 - What's the average wait time for transportation arrival?
 - Is the waiting area obscured from public view?
+- What kind of street furniture is provided?
 
 #####Jumble O' Notes 4 Yr Cogitation
 - Women comprise 75% of bus riders in North America & Western Europe. Women also tend to be more vulnerable to public transportation safety deficiencies. (See [here](http://www.endvawnow.org/en/articles/252-safe-public-transit-for-women-and-girls-.html).)
