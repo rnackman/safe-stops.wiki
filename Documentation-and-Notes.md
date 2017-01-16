@@ -6,6 +6,7 @@ The MTA's "Riding Safety" webpage provides limited safety information for bus ri
 - Eyes on the street - open businesses, residences, cameras, etc.
 - Historic crime data
 - Foot traffic
+- Is the waiting area obscured from public view?
 
 #####Jumble O' Notes 4 Yr Cogitation
 - Women comprise 75% of bus riders in North America & Western Europe. Women also tend to be more vulnerable to public transportation safety deficiencies. (See [here](http://www.endvawnow.org/en/articles/252-safe-public-transit-for-women-and-girls-.html).)
