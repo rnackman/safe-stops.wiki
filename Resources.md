@@ -1,7 +1,7 @@
 #### Reading Materials
 - [MTA Bus Safety White Paper](http://web.mta.info/safety/pdf/MTA%20Bus%20Safety%20Symposium%20White%20Paper%20-%202016.pdf)
 - [Rockefeller Public Transportation Study 2014](https://www.rockefellerfoundation.org/about-us/news-media/access-public-transportation-top/)
-
+- [UN Women - Safe Public Transit](http://www.endvawnow.org/en/articles/252-safe-public-transit-for-women-and-girls-.html)
 
 #### Datasets
 - [Foot Traffic](http://blog.placemeter.com/2014/01/17/one-way-placemeters-working-with-nyc-to-help-local-businesses/#more-79)
