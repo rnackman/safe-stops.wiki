@@ -5,6 +5,7 @@
 - [OpenIDEO Submission - RateMyBus](https://challenges.openideo.com/challenge/womens-safety/ideas/ratemybus-a-crowdsourced-mobile-safety-rating-and-review-app-for-bus-routes-and-stops-designed-to-help-women-and-girls-choose-the-safest-transportation-when-traveling-for-work-school-and-in-town-to-combat-gender-based-violence-and-harassment)
 - [UN-Habitat Global Assessment on Women's Safety](http://www.endvawnow.org/uploads/browser/files/Safety%20Survey.pdf)
 - [Safer Futures](http://www.saferfutures.org/community_research)
+- [Safer Cities](http://unhabitat.org/urban-initiatives/initiatives-programmes/safer-cities/)
 
 #### Datasets
 - [Foot Traffic](http://blog.placemeter.com/2014/01/17/one-way-placemeters-working-with-nyc-to-help-local-businesses/#more-79)
