@@ -6,7 +6,7 @@
 - [UN-Habitat Global Assessment on Women's Safety](http://www.endvawnow.org/uploads/browser/files/Safety%20Survey.pdf)
 - [Safer Futures](http://www.saferfutures.org/community_research)
 - [Safer Cities](http://unhabitat.org/urban-initiatives/initiatives-programmes/safer-cities/)
-
+- [Subway Crimes Interactive Data](http://gothamist.com/2014/06/22/here_are_the_most_least_dangerous_s.php)
 #### Datasets
 - [Foot Traffic](http://blog.placemeter.com/2014/01/17/one-way-placemeters-working-with-nyc-to-help-local-businesses/#more-79)
  - [Bi-Annual Pedestrian Count](http://www.nyc.gov/html/dot/downloads/pdf/bi-annual-ped-count-readme.pdf)
